@@ -65,4 +65,5 @@ All sizes tied on these 8 questions. I kept 140: 80 doubles the number of chunks
 Fake PDF (400), unknown topic (404), empty or long question (422), Ollama stopped (error shown).
 
 ## Watch Demo Video
-Link: 
+Link: https://drive.google.com/file/d/1wfOcKkuu515JK4sdYENKXkPZHIkquGkK/view?usp=drive_link
+
